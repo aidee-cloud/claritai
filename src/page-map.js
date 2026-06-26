@@ -69,7 +69,7 @@ export const PAGE_MAP = [
     id: 'events-list',
     label: 'Events list',
     category: 'Events',
-    path: '/app/events',
+    path: '/#/events',
     waitFor: '[data-testid="events-list"], .events-list, h1',
   },
   {
